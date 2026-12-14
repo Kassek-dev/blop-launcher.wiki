@@ -372,6 +372,10 @@ Commands:
   add            Dodaj mod: modrinth:<slug>[@wersja] (z wymaganymi zależnościami) albo
                  direct:files/<nazwa>.jar
   remove         Usuń mod po kluczu (np. sodium, modrinth:sodium, direct:files/x.jar)
+  delete         Usuń paczkę: znika z katalogu (graczom z launchera), pliki 30 dni w archiwum (pack
+                 removed / pack restore)
+  removed        Usunięte paczki (archiwum 30 dni, poza kopią zapasową)
+  restore        Przywróć usuniętą paczkę z archiwum (z wpisem w katalogu, jak przed usunięciem)
   set-server     Adres serwera gry pokazywany w launcherze (host albo host:port); publikacja:
                  release
   update         Odśwież wersje modów w pack.lock.json (wszystkie, gdy nie podano); publikacja:
@@ -385,8 +389,8 @@ Commands:
   proposal       Szczegóły propozycji: mody z wersjami, configi, komentarz gracza
   import-mrpack  Nowa paczka w packs-src z modpacka: plik .mrpack albo modpack z Modrinth
                  (<slug>[@wersja])
-  icon           Własna ikona: <paczka> <plik.png> | <paczka> --remove (bez niej launcher rysuje ją
-                 z id)
+  icon           Ikona: <paczka> <plik.png> | <paczka> --item <przedmiot-kolor> (wbudowana,
+                 animowana, np. sword-gold) | <paczka> --remove (z id)
   banner         Baner: <paczka> <plik> | <paczka> --remove (PNG/WebP, ok. 2256×640)
   help           Print this message or the help of the given subcommand(s)
 
@@ -457,6 +461,47 @@ Usage: blopctl pack remove <ID> <MOD>
 Arguments:
   <ID>   Id paczki (nazwa folderu w packs-src)
   <MOD>  Klucz moda, np. sodium, modrinth:sodium, direct:files/x.jar
+
+Options:
+  -h, --help     Print help
+```
+
+### `blopctl pack delete`
+
+```
+Usuń paczkę: znika z katalogu (graczom z launchera), pliki 30 dni w archiwum (pack removed / pack
+restore)
+
+Usage: blopctl pack delete [OPTIONS] <ID>
+
+Arguments:
+  <ID>  Id paczki (nazwa folderu w packs-src)
+
+Options:
+  -y, --yes      Bez pytania o potwierdzenie
+  -h, --help     Print help
+```
+
+### `blopctl pack removed`
+
+```
+Usunięte paczki (archiwum 30 dni, poza kopią zapasową)
+
+Usage: blopctl pack removed
+
+Options:
+  -h, --help     Print help
+```
+
+### `blopctl pack restore`
+
+```
+Przywróć usuniętą paczkę z archiwum (z wpisem w katalogu, jak przed usunięciem)
+
+Usage: blopctl pack restore <NAME>
+
+Arguments:
+  <NAME>  Nazwa z listy: blopctl pack removed (np. survival-20261214-221500)
 
 Options:
   -h, --help     Print help
@@ -597,7 +642,8 @@ Options:
 ### `blopctl pack icon`
 
 ```
-Własna ikona: <paczka> <plik.png> | <paczka> --remove (bez niej launcher rysuje ją z id)
+Ikona: <paczka> <plik.png> | <paczka> --item <przedmiot-kolor> (wbudowana, animowana, np.
+sword-gold) | <paczka> --remove (z id)
 
 Usage: blopctl pack icon [ARGS]...
 

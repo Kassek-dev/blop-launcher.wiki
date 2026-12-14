@@ -50,6 +50,18 @@ sudo blopctl panel reset-2fa <nick-admina>
 
 Wszystkie sesje się kończą, a przy następnym logowaniu ustawisz kod od nowa.
 
+## Paczki
+
+- **Paczki** pokazuje kafelki wszystkich paczek: ikona, loader i wersja Minecrafta, ostatnie wydanie, liczba
+  niewydanych zmian. Kafelek „Nowa paczka” tworzy pustą paczkę (wersja Minecrafta z listy; widać tylko loadery, które
+  ją mają — np. dla 1.20.1 nie ma NeoForge) albo paczkę z modpacka `.mrpack` / z Modrinth.
+- Strona paczki ma zakładki: **Zawartość** (lista, aktualizacje, usuwanie), **Dodaj mody** (przeglądarka Modrinth:
+  mody, resourcepacki, shadery, datapacki; kategorie, sortowanie, od razu dla wersji i loadera paczki),
+  **Configi**, **Wydania**, **Ustawienia** (ikona — wbudowana animowana albo własny PNG, baner, `pack.toml`).
+- **Wydaj…** zawsze pokazuje podgląd zmian i prosi o hasło.
+- **Usuń paczkę…** (Ustawienia) — wpisujesz id paczki i hasło; paczka znika graczom z launchera. Przez 30 dni jest
+  w sekcji „Usunięte paczki” na liście paczek: **Przywróć** (wraca też do launchera) albo **Pobierz .zip**.
+
 ## Dziennik działań
 
 Każda zmiana — z panelu i z terminalu (`sudo blopctl …`) — trafia do dziennika (zakładka „Dziennik”):
