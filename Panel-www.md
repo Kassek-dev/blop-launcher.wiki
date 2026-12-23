@@ -54,8 +54,16 @@ Wszystkie sesje się kończą, a przy następnym logowaniu ustawisz kod od nowa.
 
 - **Paczki** pokazuje kafelki wszystkich paczek: ikona, loader i wersja Minecrafta, ostatnie wydanie, liczba
   niewydanych zmian. Kafelek „Nowa paczka” tworzy pustą paczkę (wersja Minecrafta z listy; widać tylko loadery, które
-  ją mają — np. dla 1.20.1 nie ma NeoForge) albo paczkę z modpacka `.mrpack` / z Modrinth.
-- Strona paczki ma zakładki: **Zawartość** (lista, aktualizacje, usuwanie), **Dodaj mody** (przeglądarka Modrinth:
+  ją mają — np. dla 1.20.1 nie ma NeoForge) albo paczkę z modpacka `.mrpack` / z Modrinth. Od 1.0.5 **Przeglądaj
+  modpacki z Modrinth…** otwiera przeglądarkę jak „Dodaj mody” (wersja MC, loader, kategorie, sortowanie, „Pokaż
+  więcej”), a kliknięty modpack — kartę z opisem, wersjami i tym, co import weźmie z Modrinth, co wgra na serwer
+  (GitHub, GitLab, pliki z overrides) i co pominie.
+- **Propozycje graczy** (od 1.0.5 w pełnym oknie): kto i kiedy wysłał, Minecraft, loader, serwer, rozmiar, liczby modów,
+  resourcepacków i shaderów. Zakładki: **Zawartość** (ikony, wersje, typ, rozmiar, „wymagany przez”, link do Modrinth),
+  **Różnice** z paczką serwera, z której gracz zrobił kopię (dodane, usunięte, inne wersje; wymaga launchera 1.0.5 u
+  gracza) i **Configi** z podglądem plików. Panel sam sprawdza, czy wszystkie wersje są jeszcze na Modrinth; brakujące
+  są pomijane przy tworzeniu paczki.
+- Strona paczki ma zakładki: **Zawartość** (lista, aktualizacje, usuwanie, **Wgraj plik…**), **Dodaj mody** (przeglądarka Modrinth:
   mody, resourcepacki, shadery, datapacki; kategorie, sortowanie, od razu dla wersji i loadera paczki),
   **Configi**, **Wydania**, **Ustawienia** (adres serwera gry, ikona — wbudowana animowana albo własny PNG, baner, `pack.toml`).
 - **Wersja moda** (od 1.0.2): przy dodawaniu wybierasz **Najnowszą** albo konkretną wersję z listy; w **Zawartości**
@@ -66,6 +74,12 @@ Wszystkie sesje się kończą, a przy następnym logowaniu ustawisz kod od nowa.
   „Według Modrinth” (w nawiasie widać, co mówi Modrinth). Gdy Modrinth się myli, wybierz stronę ręcznie; to samo pole jest przy
   dodawaniu moda. Tam też zaznaczysz **Gracz może go wyłączyć** i **Domyślnie wyłączony**. Gracze dostaną zmianę po wydaniu.
 - Mod domyślnie wyłączony nie trafia też na serwer gry.
+- **Gracze** (od 1.0.5): ⋯ → **Zmień nick…** (login zostaje, bez limitu 30 dni), przy graczu „dawniej …” i historia nicków.
+- **Galeria** (od 1.0.5): kliknięcie skina albo peleryny otwiera podgląd 3D (obrót, animacje, peleryna/elytra).
+- **Mody z pliku** (od 1.0.5): **Wgraj plik…** w Zawartości albo przeciągnięcie plików `.jar`/`.zip` na listę. Nazwa
+  i wersja są brane z pliku, a przy modzie widać „plik z serwera”. Gdy plik jest dla innego loadera niż paczka, panel
+  ostrzega. Nowszą wersję wgrasz przez **Zmień… → Podmień plik…**: ustawienia moda zostają. Więcej:
+  [Paczki modów](Paczki-modow#mody-z-pliku).
 - Po aktualizacji serwera otwarta strona panelu pokaże przycisk **Odśwież stronę** (od 1.0.3).
 - **Serwer gry** (od 1.0.2, w Ustawieniach): adres i „Łącz z serwerem od razu po starcie gry”. Paczki z przykładowym
   adresem (`mc.example.com`) nie da się wydać. Zmiana adresu dociera do graczy z następnym wydaniem.
